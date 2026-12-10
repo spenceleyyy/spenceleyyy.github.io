@@ -1061,6 +1061,12 @@
             border-radius: 12px;
             background: #000;
         }
+        .research-addition__media video.research-addition__media--portrait {
+            width: auto;
+            max-width: 100%;
+            max-height: min(60vh, 480px);
+            margin-inline: auto;
+        }
         .research-addition__media figcaption {
             margin-top: 0.75rem;
             color: var(--muted);
@@ -1189,7 +1195,7 @@
                         <p>An early look at a project from <a href="https://www.linkedin.com/in/ram-patel-aa7371355/" target="_blank" rel="noopener">Ram Patel</a> and myself to control the movement of a robot arm using only EMG activity. In this work, we use an online decoder to detect human arm movements, and pass them to a robot. Through this design paradigm, we can enable users to take active control of the direction of the co-lift, while also detecting fatigue of the human to change the agent leading the lift.</p>
                     </div>
                     <figure class="research-addition__media">
-                        <video controls playsinline preload="none" aria-label="EMG activity used to control robot movements during a pHRI co-lifting task">
+                        <video class="research-addition__media--portrait" controls playsinline preload="none" aria-label="EMG activity used to control robot movements during a pHRI co-lifting task">
                             <source src="EMGRough_web.mp4" type="video/mp4">
                             <a href="EMGRough_web.mp4">Watch the EMG robot control demonstration (MP4)</a>
                         </video>
@@ -1484,7 +1490,7 @@
                         <p>An early look at a project from <a href="https://www.linkedin.com/in/ram-patel-aa7371355/" target="_blank" rel="noopener">Ram Patel</a> and myself to control the movement of a robot arm using only EMG activity. In this work, we use an online decoder to detect human arm movements, and pass them to a robot. Through this design paradigm, we can enable users to take active control of the direction of the co-lift, while also detecting fatigue of the human to change the agent leading the lift.</p>
                     </div>
                     <figure class="research-addition__media">
-                        <video controls playsinline preload="none" aria-label="EMG activity used to control robot movements during a pHRI co-lifting task">
+                        <video class="research-addition__media--portrait" controls playsinline preload="none" aria-label="EMG activity used to control robot movements during a pHRI co-lifting task">
                             <source src="EMGRough_web.mp4" type="video/mp4">
                             <a href="EMGRough_web.mp4">Watch the EMG robot control demonstration (MP4)</a>
                         </video>
